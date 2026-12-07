@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "catalogVersion": "2.0.10",
-  "minimumToolkitVersion": "0.31.6",
+  "catalogVersion": "2.0.11",
+  "minimumToolkitVersion": "0.33.0",
   "packages": [
     {
       "packageId": "x-plane-zibo-vnav-descent-tables",
@@ -322,7 +322,7 @@
     {
       "packageId": "wahltho.zibo-40535.cpdlc",
       "displayName": "CPDLC FANS PAGES (Experimental Beta)",
-      "description": "Optional Captain and First Officer CPDLC pages and datalink fixes. Experimental 1.3.0: simulator, physical CDU and live Hoppie tests are pending. Updating an already selected CPDLC module installs this Beta. Keep standalone and Toolkit ownership separate.",
+      "description": "Optional Captain and First Officer CPDLC pages and datalink fixes, including the native Upper DU ATC cue on all five LevelUp variants. Experimental Beta: simulator, physical CDU and live Hoppie tests remain pending. Keep standalone and Toolkit ownership separate.",
       "category": "compatibilityPackage",
       "activation": "managed",
       "supportedProducts": [
@@ -334,7 +334,7 @@
       "distribution": {
         "kind": "gitHubReleaseArchive",
         "assetNamePattern": "X-Plane-Zibo-LevelUp-737NG-CPDLC-v*.zip",
-        "manifestSchemaVersion": 3
+        "manifestSchemaVersion": 6
       }
     },
     {
@@ -1097,7 +1097,12 @@
         "cpdlc"
       ],
       "targetPaths": [
-        "plugins/xlua/scripts/B738.a_fms/B738.a_fms.lua"
+        "plugins/xlua/scripts/B738.a_fms/B738.a_fms.lua",
+        "737_60NG.acf",
+        "737_70NG.acf",
+        "737_80NG.acf",
+        "737_90NG.acf",
+        "737_9ENG.acf"
       ],
       "standaloneEvidencePaths": [
         ".zibo-cpdlc-patch/state.json",
@@ -1355,7 +1360,48 @@
           ]
         }
       ],
-      "signatures": [],
+      "signatures": [
+        {
+          "relativePath": "737_60NG.acf",
+          "text": "gen_rotary CPDLC PATCH ATC MSG"
+        },
+        {
+          "relativePath": "737_60NG.acf",
+          "text": "IMAGE EICAS/atc_message"
+        },
+        {
+          "relativePath": "737_70NG.acf",
+          "text": "gen_rotary CPDLC PATCH ATC MSG"
+        },
+        {
+          "relativePath": "737_70NG.acf",
+          "text": "IMAGE EICAS/atc_message"
+        },
+        {
+          "relativePath": "737_80NG.acf",
+          "text": "gen_rotary CPDLC PATCH ATC MSG"
+        },
+        {
+          "relativePath": "737_80NG.acf",
+          "text": "IMAGE EICAS/atc_message"
+        },
+        {
+          "relativePath": "737_90NG.acf",
+          "text": "gen_rotary CPDLC PATCH ATC MSG"
+        },
+        {
+          "relativePath": "737_90NG.acf",
+          "text": "IMAGE EICAS/atc_message"
+        },
+        {
+          "relativePath": "737_9ENG.acf",
+          "text": "gen_rotary CPDLC PATCH ATC MSG"
+        },
+        {
+          "relativePath": "737_9ENG.acf",
+          "text": "IMAGE EICAS/atc_message"
+        }
+      ],
       "resultFiles": [],
       "originalFiles": [],
       "recoveryInstruction": "Before switching to MTK, use the restore or uninstall procedure documented by this patch, preserving other patches. Then rescan. Instructions: https://github.com/wahltho/X-Plane-Zibo-LevelUp-737NG-CPDLC#readme."
