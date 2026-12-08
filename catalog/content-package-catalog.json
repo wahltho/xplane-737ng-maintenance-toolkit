@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "catalogVersion": "2.0.14",
+  "catalogVersion": "2.0.15",
   "minimumToolkitVersion": "0.33.0",
   "packages": [
     {
@@ -322,7 +322,7 @@
     {
       "packageId": "wahltho.zibo-40535.cpdlc",
       "displayName": "CPDLC FANS PAGES (Experimental Beta)",
-      "description": "Optional Captain and First Officer CPDLC pages and datalink fixes, native Upper DU ATC/ACARS indications and LevelUp notification sound through the existing FMC beep output. Experimental Beta: audible simulator, physical CDU and live Hoppie tests remain pending. Keep standalone and Toolkit ownership separate.",
+      "description": "Optional Captain and First Officer CPDLC pages and datalink fixes, native Upper DU ATC/ACARS indications and LevelUp datalink chime using the verified DingDong sample in a dedicated FMOD bank. Experimental Beta: audible simulator, physical CDU and live Hoppie tests remain pending. Keep standalone and Toolkit ownership separate.",
       "category": "compatibilityPackage",
       "activation": "managed",
       "supportedProducts": [
@@ -1102,7 +1102,14 @@
         "737_70NG.acf",
         "737_80NG.acf",
         "737_90NG.acf",
-        "737_9ENG.acf"
+        "737_9ENG.acf",
+        "fmod/737_60NG.snd",
+        "fmod/737_70NG.snd",
+        "fmod/737_80NG.snd",
+        "fmod/737_90NG.snd",
+        "fmod/737_9ENG.snd",
+        "fmod/GUIDS.txt",
+        "fmod/CPDLC_Datalink.bank"
       ],
       "standaloneEvidencePaths": [
         ".zibo-cpdlc-patch/state.json",
@@ -1110,7 +1117,9 @@
         ".patch-ownership/wahltho.zibo-40535.cpdlc.lock",
         ".patch-ownership/wahltho.zibo-40535.cpdlc/transaction"
       ],
-      "payloadPaths": [],
+      "payloadPaths": [
+        "fmod/CPDLC_Datalink.bank"
+      ],
       "markerNamespaces": [
         {
           "relativePath": "plugins/xlua/scripts/B738.a_fms/B738.a_fms.lua",
@@ -1371,38 +1380,6 @@
           "text": "IMAGE EICAS/atc_message"
         },
         {
-          "relativePath": "737_70NG.acf",
-          "text": "gen_rotary CPDLC PATCH ATC MSG"
-        },
-        {
-          "relativePath": "737_70NG.acf",
-          "text": "IMAGE EICAS/atc_message"
-        },
-        {
-          "relativePath": "737_80NG.acf",
-          "text": "gen_rotary CPDLC PATCH ATC MSG"
-        },
-        {
-          "relativePath": "737_80NG.acf",
-          "text": "IMAGE EICAS/atc_message"
-        },
-        {
-          "relativePath": "737_90NG.acf",
-          "text": "gen_rotary CPDLC PATCH ATC MSG"
-        },
-        {
-          "relativePath": "737_90NG.acf",
-          "text": "IMAGE EICAS/atc_message"
-        },
-        {
-          "relativePath": "737_9ENG.acf",
-          "text": "gen_rotary CPDLC PATCH ATC MSG"
-        },
-        {
-          "relativePath": "737_9ENG.acf",
-          "text": "IMAGE EICAS/atc_message"
-        },
-        {
           "relativePath": "737_60NG.acf",
           "text": "gen_rotary CPDLC PATCH ACARS MSG"
         },
@@ -1412,6 +1389,14 @@
         },
         {
           "relativePath": "737_70NG.acf",
+          "text": "gen_rotary CPDLC PATCH ATC MSG"
+        },
+        {
+          "relativePath": "737_70NG.acf",
+          "text": "IMAGE EICAS/atc_message"
+        },
+        {
+          "relativePath": "737_70NG.acf",
           "text": "gen_rotary CPDLC PATCH ACARS MSG"
         },
         {
@@ -1420,6 +1405,14 @@
         },
         {
           "relativePath": "737_80NG.acf",
+          "text": "gen_rotary CPDLC PATCH ATC MSG"
+        },
+        {
+          "relativePath": "737_80NG.acf",
+          "text": "IMAGE EICAS/atc_message"
+        },
+        {
+          "relativePath": "737_80NG.acf",
           "text": "gen_rotary CPDLC PATCH ACARS MSG"
         },
         {
@@ -1428,6 +1421,14 @@
         },
         {
           "relativePath": "737_90NG.acf",
+          "text": "gen_rotary CPDLC PATCH ATC MSG"
+        },
+        {
+          "relativePath": "737_90NG.acf",
+          "text": "IMAGE EICAS/atc_message"
+        },
+        {
+          "relativePath": "737_90NG.acf",
           "text": "gen_rotary CPDLC PATCH ACARS MSG"
         },
         {
@@ -1436,11 +1437,43 @@
         },
         {
           "relativePath": "737_9ENG.acf",
+          "text": "gen_rotary CPDLC PATCH ATC MSG"
+        },
+        {
+          "relativePath": "737_9ENG.acf",
+          "text": "IMAGE EICAS/atc_message"
+        },
+        {
+          "relativePath": "737_9ENG.acf",
           "text": "gen_rotary CPDLC PATCH ACARS MSG"
         },
         {
           "relativePath": "737_9ENG.acf",
           "text": "IMAGE EICAS/acars_message"
+        },
+        {
+          "relativePath": "fmod/737_60NG.snd",
+          "text": "/cpdlc_datalink_chime"
+        },
+        {
+          "relativePath": "fmod/737_70NG.snd",
+          "text": "/cpdlc_datalink_chime"
+        },
+        {
+          "relativePath": "fmod/737_80NG.snd",
+          "text": "/cpdlc_datalink_chime"
+        },
+        {
+          "relativePath": "fmod/737_90NG.snd",
+          "text": "/cpdlc_datalink_chime"
+        },
+        {
+          "relativePath": "fmod/737_9ENG.snd",
+          "text": "/cpdlc_datalink_chime"
+        },
+        {
+          "relativePath": "fmod/GUIDS.txt",
+          "text": "/cpdlc_datalink_chime"
         }
       ],
       "resultFiles": [],
