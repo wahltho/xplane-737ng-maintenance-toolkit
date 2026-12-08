@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "catalogVersion": "2.0.12",
+  "catalogVersion": "2.0.13",
   "minimumToolkitVersion": "0.33.0",
   "packages": [
     {
@@ -322,7 +322,7 @@
     {
       "packageId": "wahltho.zibo-40535.cpdlc",
       "displayName": "CPDLC FANS PAGES (Experimental Beta)",
-      "description": "Optional Captain and First Officer CPDLC pages and datalink fixes, including the native Upper DU ATC and ACARS cues on all five LevelUp variants. Experimental Beta: simulator, physical CDU and live Hoppie tests remain pending. Keep standalone and Toolkit ownership separate.",
+      "description": "Optional Captain and First Officer CPDLC pages and datalink fixes, native Upper DU ATC/ACARS indications and LevelUp notification sound through the existing FMC beep output. Experimental Beta: audible simulator, physical CDU and live Hoppie tests remain pending. Keep standalone and Toolkit ownership separate.",
       "category": "compatibilityPackage",
       "activation": "managed",
       "supportedProducts": [
@@ -1356,7 +1356,8 @@
             "-- CPDLC PATCH: STANDBY stays available until it has been sent (status 3)",
             "-- CPDLC PATCH: reach the ATC pages without an ATC key",
             "-- CPDLC PATCH: the fix follows DIRECT TO",
-            "-- CPDLC PATCH: unknown or empty response attribute = no response required"
+            "-- CPDLC PATCH: unknown or empty response attribute = no response required",
+            "-- CPDLC PATCH: LevelUp routes datalink chime through its native FMS sound"
           ]
         }
       ],
