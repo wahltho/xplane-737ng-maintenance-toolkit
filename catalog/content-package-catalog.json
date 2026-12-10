@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "catalogVersion": "2.0.15",
+  "catalogVersion": "2.0.16",
   "minimumToolkitVersion": "0.33.0",
   "packages": [
     {
@@ -182,7 +182,8 @@
       "installScope": "xPlaneInstallation",
       "targetPath": "Resources/plugins/XLinSpeak",
       "supportedChannels": [
-        "stable"
+        "stable",
+        "beta"
       ],
       "distribution": {
         "kind": "gitHubToolRelease",
