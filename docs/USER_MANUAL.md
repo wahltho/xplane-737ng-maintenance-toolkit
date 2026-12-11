@@ -102,8 +102,10 @@ Aircraft folders reached through a directory symlink or Windows junction are
 supported, including links in a parent folder. Updates and restore operate on
 the physical aircraft directory and leave the link in place. Links inside the
 aircraft remain restricted. If the link target changes, rescan before continuing.
-Older history recorded through a link may need support to reconnect it safely;
-keep its state and backups. See [linked aircraft folders](LINKED_AIRCRAFT_FOLDERS.md).
+If older history was saved through a link, scan the aircraft and use
+**Reconnect aircraft history** if MTK offers it. MTK verifies the files and
+original backups again before reconnecting. If no safe match is available, keep
+the state and backups and export diagnostics for support. See [linked aircraft folders](LINKED_AIRCRAFT_FOLDERS.md).
 
 Use the `Start` tab first.
 
@@ -620,6 +622,25 @@ Custom distributions and no-Lua ports can declare their own state in
 package information is review-only unless a dedicated custom-port update
 source is implemented.
 
+### Scenery
+
+The separate `Scenery` tab works on one airport package, without an aircraft
+selection or online catalog. It can remove selected native service-vehicle
+records, reduce supported decorative parked-car placements and add a missing
+LOD to a supported static object. Nothing is selected automatically.
+
+Close X-Plane, choose its installation and one airport package, then use
+`Analyze` and `Review selection`. Check the exact changes before applying them.
+MTK backs up and verifies the files. `Restore` returns the saved baseline;
+`Undo restore` reapplies the saved optimization. Restore before using a vendor
+updater, then analyze and review again after that update.
+
+This feature is experimental. Writes currently require macOS and local APFS
+storage; Windows and Linux support analysis only. Unsupported files or consumers
+can make individual actions unavailable. Simulator visual and FPS checks are
+still pending. See the [Scenery guide](SCENERY_OPTIMIZATION.md) for supported
+actions, backup storage and interrupted-operation recovery.
+
 ### Settings
 
 The `Settings` tab stores directory settings in `settings.json` under the
@@ -797,6 +818,32 @@ check whether the backup can be used. The history list has no restore or delete
 buttons. Keep MTK's state files and backups while investigating a problem.
 Selecting another aircraft or starting a file operation clears the list. Refresh
 it after making changes.
+
+### Check and repair aircraft files
+
+On Start, open **Check and repair aircraft files** and choose **Check aircraft files**.
+This compares your Zibo or LevelUp installation with its exact original release.
+It may need to download the full aircraft package and the matching updates.
+It does not install a newer aircraft version.
+
+The results distinguish missing original files, changed files, and paths reserved
+for patches or components. **Repair missing files** only adds missing originals
+that are safe to restore. Existing files, local edits, liveries, settings, patch
+selections and component versions stay as they are. It does not overwrite a
+changed file, reinstall a missing managed runtime file, or rebuild a damaged patch.
+Use that patch or component's own Repair action when needed.
+
+Close X-Plane before repairing. The Toolkit checks the aircraft, its history,
+the original packages and the online catalog again before applying the repair.
+A full restore point is created; **Restore aircraft** returns to the state before
+the repair, including files that were absent. Later edits or operations can block
+Restore until they are undone. Restart X-Plane after either operation.
+
+An approved full package for the installed version must be available. A newer
+release or a cumulative update by itself is not a substitute. Custom aircraft
+distributions cannot use stock repair. The cache needs room for the original
+image, and the aircraft drive needs room for a full working copy. Folder links
+are supported; links inside the aircraft are not.
 
 ### Check installation without making changes
 

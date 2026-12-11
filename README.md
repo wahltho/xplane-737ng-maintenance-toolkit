@@ -7,6 +7,11 @@ The Toolkit manages aircraft updates, optional patches and components for
 supported Zibo and LevelUp installations. Development and builds are maintained
 in a separate private repository.
 
+The experimental [Scenery tab](docs/SCENERY_OPTIMIZATION.md) offers optional
+airport optimizations with verified backups, Restore and Undo restore. Changes
+are currently enabled on local macOS/APFS storage; Windows and Linux can analyze
+packages. Simulator visual and FPS checks remain open.
+
 - [Download the latest release](https://github.com/wahltho/xplane-737ng-maintenance-toolkit/releases/latest)
 - [Installation and user manual](docs/USER_MANUAL.md)
 - [Discord support](https://discord.gg/ySS88PMuyC)
