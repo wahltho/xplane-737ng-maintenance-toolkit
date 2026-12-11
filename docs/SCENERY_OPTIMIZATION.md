@@ -73,14 +73,14 @@ neither saved image, recovery stops and keeps its evidence. Other MTK mutations
 stay blocked. Close X-Plane, make the original storage available, and use
 **Recover interrupted operation**. Do not remove the journal or backup blobs.
 Reopen MTK after manual recovery so its startup checks can finish. There is no
-force-restore button.
+force-restore button. Once staging is complete, an unrecognized staging file
+is also retained and blocks recovery. Terminal cleanup does not change targets
+that the user has edited after the operation committed.
 
 ## Storage and current qualification
 
-Write adapters are implemented for local APFS, NTFS and ext4. The current source
-enables writes only on macOS/APFS, where the native lifecycle tests have run.
-Windows and Linux remain analysis-only until their native filesystem matrix has
-passed; their parser tests alone are insufficient. SMB, NFS, FUSE, cloud storage,
+Optimization, Restore and Undo restore use the same transaction system on
+Windows/NTFS, macOS/APFS and Linux x64/ext4. SMB, NFS, FUSE, cloud storage,
 placeholders and unknown filesystems are analysis-only. Backups and Toolkit state
 must also use qualified local storage. Backups must be outside X-Plane and the
 transactional state directories. MTK's standard `backups/scenery-optimizations`
@@ -90,6 +90,7 @@ Each target's bytes, last-write time, attributes and supported access metadata
 are preserved. Unsupported metadata, internal links, hard links and ambiguous
 paths block writes. NTFS alternate streams are rejected rather than discarded.
 A moved package or retargeted root link is not adopted automatically in V1.
+Linux uses the system ACL library (`libacl.so.1`) to preserve POSIX access rules.
 
 ## Validation and release boundary
 
@@ -109,7 +110,7 @@ To include that oracle in a developer test run:
 MTK_DSFTOOL='/path/to/DSFTool' dotnet test tests/LevelUp.NavTableUpdater.Core.Tests/LevelUp.NavTableUpdater.Core.Tests.csproj --filter FullyQualifiedName~Scenery
 ```
 
-For a real-airport file-lifecycle check on macOS, set
+For a real-airport file-lifecycle check, set
 `MTK_SCENERY_AIRPORT_SOURCE` to one local airport package and run the
 `SceneryRealAirportTests` filter. The test makes a full, temporary copy outside
 the repository. It checks every copied file through Apply, repeated Apply,
@@ -119,12 +120,12 @@ An optional `MTK_SCENERY_ACCEPTANCE_REPORT` must name a new file outside both
 airport trees. Reopening the manager/state is a persistence check, not a simulator
 restart or a visual/FPS test.
 
-Introduced as an experimental feature in MTK 0.34.0. Windows/NTFS and Linux/ext4
-writes remain disabled until native qualification. Simulator checks still need
+The initial MTK 0.34.0 publication was withdrawn. MTK 0.34.1 adds
+native Windows/NTFS and Linux x64/ext4 transactions. Simulator checks still need
 to cover service removal, car density and day/night LOD behavior. File correctness
 does not establish visual acceptability or FPS gains.
 
-Local validation on 2026-12-11, after independent review and its corrections:
+The original macOS-only qualification on 2026-12-11, before withdrawal:
 the full suite passed with 2,144 tests and 24 environment-dependent skips.
 That includes 215 Scenery tests and 43 MainWindow UI/diagnostic tests. The
 opt-in real-airport case was run separately on complete copies of Aerosoft Faro
@@ -137,3 +138,29 @@ The review record and precise test boundaries are in
 Diagnostic export includes the scenery status, recovery phase, plan digest and
 managed paths/hashes, with normal path anonymization. It contains no scenery
 payloads, geometry, backups or raw ACL/user identities. Nothing is uploaded.
+
+### Native file replacement
+
+macOS and Linux atomically exchange the staged and current files, retaining the
+old file for verification and recovery. Windows locks both files and their
+parent directories, then moves the old file aside, installs the new file and
+returns the old file to staging. Each rename refuses to overwrite an existing
+name. The journal and deterministic displaced-file names allow recovery after
+either intermediate step, including when apt.dat is temporarily absent.
+
+Recovery checks the entire file vector, backup images and ownership receipt
+before changing files. Unknown target, stage or displaced files are retained and
+block the operation. File bytes, timestamps and supported access metadata are
+verified in every direction. This protects against process interruption; it is
+not a guarantee against storage hardware failure or loss of cached writes in a
+power outage.
+
+The Windows adapter also restores the original Archive attribute after renaming;
+NTFS sets that bit automatically. Interrupted operations recognize only this
+specific temporary difference. Changes to content, permissions, timestamps or
+other attributes still block recovery. ACL comparisons preserve the owner,
+group, every access rule and inheritance protection; they ignore only Windows'
+auto-inheritance bookkeeping flag, which snapshot copies do not retain.
+
+For the subsequent native-platform test results and their limits, see
+[the Windows/Linux qualification record](validation/scenery-platforms-2026-12-11.md).

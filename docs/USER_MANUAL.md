@@ -635,8 +635,9 @@ MTK backs up and verifies the files. `Restore` returns the saved baseline;
 `Undo restore` reapplies the saved optimization. Restore before using a vendor
 updater, then analyze and review again after that update.
 
-This feature is experimental. Writes currently require macOS and local APFS
-storage; Windows and Linux support analysis only. Unsupported files or consumers
+This feature is experimental. Writes support local Windows/NTFS, macOS/APFS
+and Linux x64/ext4 storage. Toolkit state and backups also need supported local
+storage. Unsupported files or consumers
 can make individual actions unavailable. Simulator visual and FPS checks are
 still pending. See the [Scenery guide](SCENERY_OPTIMIZATION.md) for supported
 actions, backup storage and interrupted-operation recovery.

@@ -9,8 +9,8 @@ in a separate private repository.
 
 The experimental [Scenery tab](docs/SCENERY_OPTIMIZATION.md) offers optional
 airport optimizations with verified backups, Restore and Undo restore. Changes
-are currently enabled on local macOS/APFS storage; Windows and Linux can analyze
-packages. Simulator visual and FPS checks remain open.
+are enabled on local Windows/NTFS, macOS/APFS and Linux x64/ext4 storage.
+Simulator visual and FPS checks remain open.
 
 - [Download the latest release](https://github.com/wahltho/xplane-737ng-maintenance-toolkit/releases/latest)
 - [Installation and user manual](docs/USER_MANUAL.md)
