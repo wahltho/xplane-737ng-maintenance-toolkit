@@ -59,6 +59,11 @@ compatibility packages can recover this reference only from a retained verified
 package that reproduces the recorded installed output. Whole-file replacements,
 deletions and exclusive scopes retain their complete-file or scope checks.
 
+MTK 0.34.3 corrects partial text verification for repeated instructions and
+contexts found in published FMS and Tablet scripts. Historical references remain
+readable and are reconstructed only with verified original backups and retained
+package evidence. No state reset or removal of backups is required.
+
 An identical result hash does not prove ownership. A standalone receipt,
 reserved payload or installed patch signature without a valid MTK chain blocks
 MTK writes. This also covers a manually copied patch with no receipt. Unknown

@@ -24,10 +24,10 @@ Choose the installer or portable package for your operating system. macOS
 packages are available for Apple silicon and Intel. Existing managed Toolkit
 installations can use the integrated application update function.
 
-MTK 0.34.2 preserves verified independent edits when applying partial-file
-aircraft patches, including default-view changes and other managed patches.
-Update, Repair and Restore use the same verified partial-change evidence.
-Overlapping changes or an incomplete backup chain still stop the operation.
+MTK 0.34.3 fixes a regression that rejected valid published patch combinations,
+including FMS and Tablet changes. Independent edits, other managed patches and
+verified original backups are retained through Update, Repair and Restore.
+Use the integrated Toolkit update function to install the application fix.
 
 The public release address and filenames remain the same. Catalog releases
 are published separately as `catalog-v*`; a catalog update does not require a
