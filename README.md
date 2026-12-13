@@ -24,10 +24,11 @@ Choose the installer or portable package for your operating system. macOS
 packages are available for Apple silicon and Intel. Existing managed Toolkit
 installations can use the integrated application update function.
 
-MTK 0.34.3 fixes a regression that rejected valid published patch combinations,
-including FMS and Tablet changes. Independent edits, other managed patches and
-verified original backups are retained through Update, Repair and Restore.
-Use the integrated Toolkit update function to install the application fix.
+MTK 0.34.4 fixes a startup performance regression introduced in 0.34.2 and still
+present in 0.34.3. Existing patch installations avoid repeated legacy verification
+work, and the local release check runs in the background. Ownership and verified
+original-backup checks are retained. Use **Settings → Check for Toolkit updates
+now** to install the application fix.
 
 The public release address and filenames remain the same. Catalog releases
 are published separately as `catalog-v*`; a catalog update does not require a

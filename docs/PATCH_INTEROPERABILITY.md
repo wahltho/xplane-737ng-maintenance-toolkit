@@ -64,6 +64,13 @@ contexts found in published FMS and Tablet scripts. Historical references remain
 readable and are reconstructed only with verified original backups and retained
 package evidence. No state reset or removal of backups is required.
 
+MTK 0.34.4 avoids repeating that reconstruction when an unchanged single-owner
+file already has complete installed-file and original-backup proof. Existing
+partial references are retained. Modified files and shared ownership continue
+through their existing partial or backup-chain verification. Startup release
+checking performs this local work in the background; the state format and
+ownership requirements are unchanged.
+
 An identical result hash does not prove ownership. A standalone receipt,
 reserved payload or installed patch signature without a valid MTK chain blocks
 MTK writes. This also covers a manually copied patch with no receipt. Unknown
