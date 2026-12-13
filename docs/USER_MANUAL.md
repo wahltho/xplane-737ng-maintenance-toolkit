@@ -296,6 +296,15 @@ required patches; its other patches are optional. All Zibo patches are optional.
 The individual versions are listed under **Patch versions** on Start. Optional
 module selection remains under Advanced.
 
+For partial-file aircraft patches, MTK can preserve independent changes outside
+the verified patch ranges, including default views and other managed patches.
+Update, Repair and Restore use the saved partial-change evidence and original
+backups. Overlapping changes, ambiguous context or incomplete evidence stop the
+operation. Historical installations need a recoverable verified reference;
+whole-file replacements still require the complete managed file to match.
+Keep state and backups when an operation is blocked, and export diagnostics for
+support rather than deleting that evidence.
+
 At startup, the Toolkit checks immutable `catalog-v*` releases in the Toolkit
 repository for updated package discovery metadata. A downloaded catalog becomes
 active only after schema, version, repository URL and minimum Toolkit version

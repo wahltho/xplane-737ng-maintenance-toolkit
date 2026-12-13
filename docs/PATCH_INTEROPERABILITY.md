@@ -50,6 +50,15 @@ existing component and transaction backup records. Every backup used as evidence
 An original containing the same patch's markers or installed signatures is not
 accepted as an unpatched original.
 
+Since MTK 0.34.2, partial-file operations can also prove ownership using saved
+reversible text, byte or PNG pixel changes against a hash-verified original.
+Independent edits outside those ranges are retained during Update, Repair,
+Restore and Uninstall. Shared partial owners need an unambiguous combined
+reference; overlapping edits or missing context stop the operation. Historical
+compatibility packages can recover this reference only from a retained verified
+package that reproduces the recorded installed output. Whole-file replacements,
+deletions and exclusive scopes retain their complete-file or scope checks.
+
 An identical result hash does not prove ownership. A standalone receipt,
 reserved payload or installed patch signature without a valid MTK chain blocks
 MTK writes. This also covers a manually copied patch with no receipt. Unknown
