@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "catalogVersion": "2.0.17",
+  "catalogVersion": "2.0.18",
   "minimumToolkitVersion": "0.33.0",
   "packages": [
     {
@@ -3188,6 +3188,193 @@
             "path": "plugins/xlua/scripts/B738.sound/B738.sound.lua",
             "size": 7306,
             "sha256": "633569283cfc3d5883b88b6b7bf8e359ec06d36150d984c21b8bdb521379660d"
+          },
+          {
+            "path": "plugins/xlua/scripts/B738.tablet/B738.tablet.lua",
+            "size": 794151,
+            "sha256": "89598db3a999bade26faf960ad5c76f2d15bb08e7b1f8106a597e2998a2e8c72"
+          },
+          {
+            "path": "plugins/xlua/scripts/B738.zz.sim_cockpit/B738.zz.sim_cockpit.lua",
+            "size": 43919,
+            "sha256": "da81508ecffb0309e159ece292fe04498e961ab1f3cc27064c19a2f786d837f6"
+          },
+          {
+            "path": "plugins/xlua/win_x64/xlua.xpl",
+            "size": 1379840,
+            "sha256": "8d67d2dcedd5b5533f1fe3947d3796c5dcd38dad83197973ec722a2aef235c29"
+          },
+          {
+            "path": "plugins/zibomod/lin_x64/zibomod.xpl",
+            "size": 4552680,
+            "sha256": "73b7a9c5ff20b414cb0d915d65c6e45f8c03701ea222e559f8c7eefbef119756"
+          },
+          {
+            "path": "plugins/zibomod/mac_x64/zibomod.xpl",
+            "size": 7294096,
+            "sha256": "42837fff2b5b9922c4a1fae55a4646f5343f2b98a899f1f1d6a77a1a85dd2f93"
+          },
+          {
+            "path": "plugins/zibomod/win_x64/zibomod.xpl",
+            "size": 2762240,
+            "sha256": "12752872d3b18f0ea0817952db7a0d0a8f78f274e421a7e07468c9c06ad45f35"
+          }
+        ],
+        "identityPaths": [
+          "objects/737_cockpit_ovhd2.obj",
+          "plugins/xlua/64/lin.xpl",
+          "plugins/xlua/64/mac.xpl",
+          "plugins/xlua/64/win.xpl",
+          "plugins/xlua/init.lua",
+          "plugins/xlua/lin_x64/xlua.xpl",
+          "plugins/xlua/mac_x64/xlua.xpl",
+          "plugins/xlua/win_x64/xlua.xpl",
+          "plugins/zibomod/lin_x64/zibomod.xpl",
+          "plugins/zibomod/mac_x64/zibomod.xpl",
+          "plugins/zibomod/win_x64/zibomod.xpl"
+        ]
+      },
+      {
+        "id": "levelup-2.S1.0-archive-zibo-4.05.08",
+        "productId": "levelup-737ng",
+        "aircraftVersion": "2.S1.0",
+        "zibomodVersion": "4.05.08",
+        "upstreamPackages": [],
+        "files": [
+          {
+            "path": "737_60NG.acf",
+            "size": 5792660,
+            "sha256": "463417a404f3299e2b161d5be0a83ba3590446fb83b1c49b281895bdf6ed44e1"
+          },
+          {
+            "path": "737_70NG.acf",
+            "size": 6411649,
+            "sha256": "4844566b7e8b5f81264816978c3879fc67cac0a02a2a3f3d0a951d7ac09bbe71"
+          },
+          {
+            "path": "737_80NG.acf",
+            "size": 6352131,
+            "sha256": "f7dd8e145b3941deb2ad8b08c8df70f856dbd493a700d15a594ab2c45509c0eb"
+          },
+          {
+            "path": "737_90NG.acf",
+            "size": 6350659,
+            "sha256": "69c5f3bac87578acf9e903706198a4fab697b3ddde12af2f86857e1cda176fc3"
+          },
+          {
+            "path": "737_9ENG.acf",
+            "size": 6409337,
+            "sha256": "a09ceb2bbbf7077aa6306f42ea9bbe717c131448473b5b84c4f26eaf5175c6dd"
+          },
+          {
+            "path": "objects/737_cockpit_ovhd2.obj",
+            "size": 1847860,
+            "sha256": "6c57049286f4b83e8dcf144a8f03becea197aad0be96be66e2df99efab97dce3"
+          },
+          {
+            "path": "objects/737cockpit_overhead2.dds",
+            "size": 11184952,
+            "sha256": "878e1b0976d9ba6d7aed746db25147c91232a7460b36dd9d730892c40de65979"
+          },
+          {
+            "path": "objects/737cockpit_overhead2_LIT.dds",
+            "size": 11184952,
+            "sha256": "c4b9af91199649e50a2a5a9241021f1894f3dfa5a767ba8f6550e80a37b3e3ff"
+          },
+          {
+            "path": "objects/737cockpit_overhead2_NML.png",
+            "size": 8426836,
+            "sha256": "00617d182c630439dcdb634afaa40bf60fc7873dfcacaa6aaeaf37b42ff49aad"
+          },
+          {
+            "path": "plugins/xlua/64/lin.xpl",
+            "size": 624680,
+            "sha256": "7035372216c98675fe528b558ed8cea6aa03e6089f3b1b66e452f6fc5cddad47"
+          },
+          {
+            "path": "plugins/xlua/64/mac.xpl",
+            "size": 619748,
+            "sha256": "6bb23670b8771eca3746275bebcc2671710fc4ad2f29d7c230998e2a79a42c96"
+          },
+          {
+            "path": "plugins/xlua/64/win.xpl",
+            "size": 1059328,
+            "sha256": "31f515138a7141e89c7487dc4b06c42301674d5b4c8bae0b1832a5e92a698253"
+          },
+          {
+            "path": "plugins/xlua/init.lua",
+            "size": 12445,
+            "sha256": "1c9b05c28b91075bd5dc35326b21e8259e1ec4d89179b32369b6788c2afa5aa9"
+          },
+          {
+            "path": "plugins/xlua/lin_x64/xlua.xpl",
+            "size": 742208,
+            "sha256": "4936f803d0495aa5b98ff29c8752700cdd3f02d3a94939723382c6f14ff4a563"
+          },
+          {
+            "path": "plugins/xlua/mac_x64/xlua.xpl",
+            "size": 1427248,
+            "sha256": "679a35c77aa654bd62769046a0a7187a35e9209b71889844a9521672ce407fb5"
+          },
+          {
+            "path": "plugins/xlua/scripts/B738.LATLON/B738.LATLON.lua",
+            "size": 126739,
+            "sha256": "65f61f3ab62d9a4f509bd93ad6853cf59237277231107930ce6701da0e6d3414"
+          },
+          {
+            "path": "plugins/xlua/scripts/B738.ZZZ_AXP_5_added_logic_ULTIMATE/B738.ZZZ_AXP_5_added_logic_ULTIMATE.lua",
+            "size": 4164,
+            "sha256": "afd532f522b3ceb61302a2a84bab974fba110350fd6fe96a96d6bb4e1bffc22b"
+          },
+          {
+            "path": "plugins/xlua/scripts/B738.a_AXP_1_EQ_commands/B738.a_AXP_1_EQ_commands.lua",
+            "size": 2651,
+            "sha256": "9b55d97cc45b04f509e439e9bde623d98d29f912d9f8c5f907a1fdb16cc03bf3"
+          },
+          {
+            "path": "plugins/xlua/scripts/B738.a_AXP_2_flightcontrol_commands/B738.a_AXP_2_flightcontrol_commands.lua",
+            "size": 1650,
+            "sha256": "625bf49d87af3288c8662f12f252b17d4b1156440a37ad2a3811675176457384"
+          },
+          {
+            "path": "plugins/xlua/scripts/B738.a_AXP_3_FMOD_commands/B738.a_AXP_3_FMOD_commands.lua",
+            "size": 28149,
+            "sha256": "56280ca0b74ebe2d030d34b745c1a05ef419e7cb689e61237e08b1ada18bc51e"
+          },
+          {
+            "path": "plugins/xlua/scripts/B738.a_AXP_4_FMOD_logic/B738.a_AXP_4_FMOD_logic.lua",
+            "size": 75587,
+            "sha256": "5616adfec10f614f76ed62e01f04468366281b4cb6f55ac15fdb987f9d286cb3"
+          },
+          {
+            "path": "plugins/xlua/scripts/B738.a_fms/B738.a_fms.lua",
+            "size": 5252794,
+            "sha256": "43916b6288d397854a24ce59745967f50d13e6d183f51137364463d0f398f582"
+          },
+          {
+            "path": "plugins/xlua/scripts/B738.anav/B738.anav.lua",
+            "size": 65481,
+            "sha256": "e8a33326301a9c2f57a56e13a79484c1a2cd6022c40587f98338040cd3ecdb7c"
+          },
+          {
+            "path": "plugins/xlua/scripts/B738.calc/B738.calc.lua",
+            "size": 373254,
+            "sha256": "ab8f098299d2668fb19901efd2223f0568aeda739999c5ac4fdba94c3b99e685"
+          },
+          {
+            "path": "plugins/xlua/scripts/B738.glaresheild/B738.glaresheild.lua",
+            "size": 236724,
+            "sha256": "1ad9a68285995001c050084d9921e14c8688289b8250ad285733d35105c24eae"
+          },
+          {
+            "path": "plugins/xlua/scripts/B738.sine/B738.sine.lua",
+            "size": 17379,
+            "sha256": "35a1da615e0d7047dd4325857e53bb067f46541f1eff15dab1496c68867acf51"
+          },
+          {
+            "path": "plugins/xlua/scripts/B738.sound/B738.sound.lua",
+            "size": 7526,
+            "sha256": "68377307ca09a5cb824c17c889030eaa66d1f511922097664732f5db10da13cf"
           },
           {
             "path": "plugins/xlua/scripts/B738.tablet/B738.tablet.lua",
