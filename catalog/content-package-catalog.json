@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "catalogVersion": "2.0.18",
+  "catalogVersion": "2.0.19",
   "minimumToolkitVersion": "0.33.0",
   "packages": [
     {
@@ -212,6 +212,34 @@
       "distribution": {
         "kind": "gitHubToolRelease",
         "manifestAssetNamePattern": "YAL-HoppieHelper-*-manifest.json",
+        "manifestSchemaVersion": 1
+      }
+    },
+    {
+      "packageId": "wahltho.fscb738tq-nextgen",
+      "displayName": "FSC B737 Throttle Quadrant Nextgen",
+      "description": "Standalone FSC throttle quadrant plugin for Zibo. Before updating a manual installation, rename profiles/zibo_b738.json to FSC_zibo_b738.json if only the old name exists. If both exist, keep one active Zibo profile. Set up and calibrate the hardware in X-Plane.",
+      "category": "tool",
+      "activation": "explicitOptIn",
+      "supportedProducts": [
+        "zibo-737ng"
+      ],
+      "supportedPlatforms": [
+        "win-x64",
+        "osx-x64",
+        "osx-arm64",
+        "linux-x64"
+      ],
+      "repositoryUrl": "https://github.com/wahltho/FSCB738TQ-Nextgen",
+      "restartRequired": true,
+      "installScope": "xPlaneInstallation",
+      "targetPath": "Resources/plugins/FSCB738TQ-Nextgen",
+      "supportedChannels": [
+        "stable"
+      ],
+      "distribution": {
+        "kind": "gitHubToolRelease",
+        "manifestAssetNamePattern": "FSCB738TQ-Nextgen-*-manifest.json",
         "manifestSchemaVersion": 1
       }
     },
