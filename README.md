@@ -24,11 +24,11 @@ Choose the installer or portable package for your operating system. macOS
 packages are available for Apple silicon and Intel. Existing managed Toolkit
 installations can use the integrated application update function.
 
-MTK 0.34.4 fixes a startup performance regression introduced in 0.34.2 and still
-present in 0.34.3. Existing patch installations avoid repeated legacy verification
-work, and the local release check runs in the background. Ownership and verified
-original-backup checks are retained. Use **Settings → Check for Toolkit updates
-now** to install the application fix.
+MTK 0.34.5 adds verified recovery for historical Zibo and LevelUp maintenance
+groups blocked by manually installed optimized XLua. Use **Settings → Check for
+Toolkit updates now**, then open **Check and repair aircraft files** on Start and
+choose **Recover maintenance installation**. The maintenance group Update can
+also offer the recovery, with verified backups and Undo.
 
 The public release address and filenames remain the same. Catalog releases
 are published separately as `catalog-v*`; a catalog update does not require a

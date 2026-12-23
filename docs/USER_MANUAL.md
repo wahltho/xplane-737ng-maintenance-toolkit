@@ -855,6 +855,20 @@ distributions cannot use stock repair. The cache needs room for the original
 image, and the aircraft drive needs room for a full working copy. Folder links
 are supported; links inside the aircraft are not.
 
+### Recover a maintenance installation
+
+If an existing MTK maintenance patch group is blocked by a manually installed
+optimized XLua runtime, update to MTK 0.34.5 or newer. Close X-Plane, select the
+aircraft on Start, open **Check and repair aircraft files**, and choose **Recover
+maintenance installation**. MTK verifies the installed patches, runtime, original
+archives and the current approved combination before asking for confirmation.
+The maintenance group Update can offer the same recovery.
+
+The operation needs space for a complete working copy. When successful, the
+maintenance patches and XLua are managed together, with verified originals and
+Undo available. If validation fails, keep the aircraft and MTK backups and use
+the reported reason for support.
+
 ### Check installation without making changes
 
 On Start, click **Check installation** in the Update status card. The Toolkit
