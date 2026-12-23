@@ -24,11 +24,15 @@ Choose the installer or portable package for your operating system. macOS
 packages are available for Apple silicon and Intel. Existing managed Toolkit
 installations can use the integrated application update function.
 
-MTK 0.34.5 adds verified recovery for historical Zibo and LevelUp maintenance
-groups blocked by manually installed optimized XLua. Use **Settings → Check for
-Toolkit updates now**, then open **Check and repair aircraft files** on Start and
-choose **Recover maintenance installation**. The maintenance group Update can
-also offer the recovery, with verified backups and Undo.
+MTK 0.35.0 extends catalog-driven recovery for historical Zibo and LevelUp
+maintenance installations. Additional verified earlier patch combinations can
+now be supported through catalog updates, helping users maintain their existing
+aircraft without reinstalling. Use **Settings → Check for Toolkit updates now**,
+then run the maintenance group Update. When offered, choose **Check files** and
+**Repair history**, then run Update again. For a manually installed optimized
+XLua runtime, open **Check and repair aircraft files** on Start and choose
+**Recover maintenance installation**. Recovery preserves verified backups and
+provides Undo.
 
 The public release address and filenames remain the same. Catalog releases
 are published separately as `catalog-v*`; a catalog update does not require a

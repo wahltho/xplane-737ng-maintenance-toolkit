@@ -869,6 +869,15 @@ maintenance patches and XLua are managed together, with verified originals and
 Undo available. If validation fails, keep the aircraft and MTK backups and use
 the reported reason for support.
 
+MTK 0.35.0 also recognizes verified earlier patch combinations recorded as
+original backups. The current content catalog defines these historical states;
+when all recorded originals and installed files match, MTK can rebuild the
+maintenance Restore history. Additional verified historical combinations can be
+supported through catalog updates. Update the Toolkit to 0.35.0 or newer to use
+this capability. Run the maintenance group Update with X-Plane closed. When MTK
+offers **Check patch history?**, choose **Check files**. If an exact match is
+found, choose **Repair history** when prompted, then run Update again.
+
 ### Check installation without making changes
 
 On Start, click **Check installation** in the Update status card. The Toolkit

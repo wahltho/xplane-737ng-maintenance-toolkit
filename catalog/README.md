@@ -31,6 +31,32 @@ Do not replace an existing catalog release. Raise `catalogVersion`, validate the
 catalog, and publish a new `catalog-v*` release. This needs no new app build unless
 the contract requires functionality not supported by the released Toolkit.
 
+### Historical managed patch originals (Toolkit 0.35.0+)
+
+A copied-patch recovery recipe can declare `historicalPreimages`. Each entry
+names an immutable `approvalId` and the subset of its `modules` to replay from
+the verified original aircraft archive. The approval must be pinned, approved
+for the same group, aircraft baseline, runtime and platforms. An entry can
+represent an earlier standalone or managed patch combination recorded as the
+original of a later MTK group. The same predecessor can be reused for other
+approved current selections on that baseline and runtime.
+
+MTK requires complete current-image reconstruction, consistent owner records,
+and one complete predecessor image matching all recorded originals and their
+verified backups. It preserves the previous history for Undo. Adding a
+historical selection does not authorize unknown edits or independent standalone
+ownership. Before publishing, reproduce the reported backup hashes using the
+original aircraft archive and the pinned packages, and exercise recovery,
+restart, Restore and Undo in the regression suite. Further verified historical
+selections can be published through the catalog alone.
+
+Maintain these recipes in `aircraft-compatibility-baseline.json`, advance its
+catalog version, and regenerate `content-package-catalog.next.json` with
+`python3 tools/materialize_compatibility_catalog.py`. The `--check` option
+verifies that the candidate matches the reviewed seed before publication.
+Publish MTK 0.35.0 before promoting catalog 2.0.21, which requires that
+application version.
+
 ## Maintaining ownership policies
 
 For a new patch, record its package/repository identity, products, module IDs and
