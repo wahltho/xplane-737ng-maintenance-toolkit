@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "catalogVersion": "2.0.20",
-  "minimumToolkitVersion": "0.33.0",
+  "catalogVersion": "2.0.21",
+  "minimumToolkitVersion": "0.35.0",
   "packages": [
     {
       "packageId": "x-plane-zibo-vnav-descent-tables",
@@ -4132,6 +4132,20 @@
       }
     ],
     "copiedPatchRecoveryRecipes": [
+      {
+        "contractVersion": 1,
+        "id": "levelup-51c-managed-vnav-fans-wb-upstream",
+        "groupId": "wahltho.levelup-737ng.maintenance",
+        "approvalId": "levelup-2.S1.51C-zibo-4.05.35-00000000-upstream",
+        "historicalPreimages": [
+          {
+            "approvalId": "levelup-2.S1.51C-zibo-4.05.35-00000000-upstream",
+            "modules": [
+              "vnav"
+            ]
+          }
+        ]
+      },
       {
         "contractVersion": 1,
         "id": "levelup-51c-managed-vnav-fans-wb-xlua-1.3.7r5",
