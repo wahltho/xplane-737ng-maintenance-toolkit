@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "catalogVersion": "2.0.19",
+  "catalogVersion": "2.0.20",
   "minimumToolkitVersion": "0.33.0",
   "packages": [
     {
@@ -89,7 +89,7 @@
     {
       "packageId": "wahltho.optimized-xlua",
       "displayName": "Optimized XLua",
-      "description": "Optional optimized XLua runtime for Zibo or LevelUp. Beta XLua 2 requires X-Plane 12.4.4 or newer. Use Stable XLua 1 with earlier X-Plane versions. Aircraft scripts are preserved.",
+      "description": "Optional optimized XLua runtime for Zibo or LevelUp. Beta XLua 2 requires X-Plane 12.4.4 or newer. Use Stable XLua 1 with earlier X-Plane versions. Aircraft scripts are preserved. If a manually installed optimized runtime blocks a historical MTK maintenance group update, update MTK to 0.34.5 or newer and use Recover maintenance installation on Start.",
       "category": "aircraftComponent",
       "activation": "explicitOptIn",
       "supportedProducts": [
