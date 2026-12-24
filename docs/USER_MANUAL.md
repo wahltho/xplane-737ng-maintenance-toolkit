@@ -882,6 +882,13 @@ release check failed (or **Update** when an update is available). When MTK offer
 choose **Repair history** when prompted, then run the maintenance patch action
 again.
 
+During **Check files**, the progress panel shows elapsed time and the current
+step. A moving bar indicates work with no known total. If **Repair history**
+does not appear, wait for the buttons to become active and use **Export
+diagnostics** in the same session, before restarting MTK or running another
+operation. The ZIP includes the recovery steps and the result of the check.
+Review the report before sharing it.
+
 ### Check installation without making changes
 
 On Start, click **Check installation** in the Update status card. The Toolkit
