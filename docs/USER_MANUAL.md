@@ -862,7 +862,8 @@ optimized XLua runtime, update to MTK 0.34.5 or newer. Close X-Plane, select the
 aircraft on Start, open **Check and repair aircraft files**, and choose **Recover
 maintenance installation**. MTK verifies the installed patches, runtime, original
 archives and the current approved combination before asking for confirmation.
-The maintenance group Update can offer the same recovery.
+The **Install/update** or **Update** action for **LevelUp maintenance patches**
+under **Components & Aircraft Patches** on Start can offer the same recovery.
 
 The operation needs space for a complete working copy. When successful, the
 maintenance patches and XLua are managed together, with verified originals and
@@ -874,9 +875,12 @@ original backups. The current content catalog defines these historical states;
 when all recorded originals and installed files match, MTK can rebuild the
 maintenance Restore history. Additional verified historical combinations can be
 supported through catalog updates. Update the Toolkit to 0.35.0 or newer to use
-this capability. Run the maintenance group Update with X-Plane closed. When MTK
-offers **Check patch history?**, choose **Check files**. If an exact match is
-found, choose **Repair history** when prompted, then run Update again.
+this capability. With X-Plane closed, go to **Start → Components & Aircraft
+Patches → LevelUp maintenance patches** and click **Install/update** if the
+release check failed (or **Update** when an update is available). When MTK offers
+**Check patch history?**, choose **Check files**. If an exact match is found,
+choose **Repair history** when prompted, then run the maintenance patch action
+again.
 
 ### Check installation without making changes
 
