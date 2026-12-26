@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "catalogVersion": "2.0.22",
+  "catalogVersion": "2.0.23",
   "minimumToolkitVersion": "0.35.0",
   "packages": [
     {
@@ -351,7 +351,7 @@
     {
       "packageId": "wahltho.zibo-40535.cpdlc",
       "displayName": "CPDLC FANS PAGES (Experimental Beta)",
-      "description": "Optional Captain and First Officer CPDLC pages and datalink fixes, native Upper DU ATC/ACARS indications and LevelUp datalink chime using the verified DingDong sample in a dedicated FMOD bank. Experimental Beta: audible simulator, physical CDU and live Hoppie tests remain pending. Keep standalone and Toolkit ownership separate. Version 1.3.7 qualifies optional Helper weather with repeat/multi-ICAO completion fixes; the existing bridge interface and ownership remain unchanged.",
+      "description": "Optional Captain and First Officer CPDLC pages and datalink fixes, native Upper DU ATC/ACARS indications and LevelUp datalink chime using the verified DingDong sample in a dedicated FMOD bank. Experimental Beta: audible simulator, physical CDU and live Hoppie tests remain pending. Keep standalone and Toolkit ownership separate. Version 1.3.8 supports responses to matching PREDEP clearances without an ATC logon, preserves status messages without granting response rights and retains Helper weather support. The bridge interface and ownership remain unchanged.",
       "category": "compatibilityPackage",
       "activation": "managed",
       "supportedProducts": [
