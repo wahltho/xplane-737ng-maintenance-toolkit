@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "catalogVersion": "2.0.25",
+  "catalogVersion": "2.0.26",
   "minimumToolkitVersion": "0.35.0",
   "packages": [
     {
@@ -351,7 +351,7 @@
     {
       "packageId": "wahltho.zibo-40535.cpdlc",
       "displayName": "CPDLC FANS PAGES (Experimental Beta)",
-      "description": "Optional Captain and First Officer CPDLC pages and datalink fixes, native Upper DU ATC/ACARS indications and LevelUp datalink chime using the verified DingDong sample in a dedicated FMOD bank. Experimental Beta: audible simulator, physical CDU and live Hoppie tests remain pending. Keep standalone and Toolkit ownership separate. Version 1.3.10 keeps a matched OPEN PREDEP clearance answerable on either CDU without an ATC logon after the uplink counter expires. It prevents duplicate replies after a COM3 interruption following bridge handoff. FSM, incomplete and withdrawn clearances stay readable without reply rights. Helper weather support is retained. The bridge interface and ownership remain unchanged.",
+      "description": "Optional Captain and First Officer CPDLC pages and datalink fixes, native Upper DU ATC/ACARS indications and LevelUp datalink chime using the verified DingDong sample in a dedicated FMOD bank. Experimental Beta: audible simulator, physical CDU and live Hoppie tests remain pending. Keep standalone and Toolkit ownership separate. Version 1.3.11 recognizes addressed CLRD TO departure clearances without a CLD/PDC prefix or logon. Either CDU can send ROGER for an R response when the station, flight and destination match a single outstanding PREDEP request. Incomplete or ambiguous clearances stay readable without reply rights. Replays cannot close a later request while the receipt remains in history. Helper weather support is retained. The bridge interface and ownership remain unchanged.",
       "category": "compatibilityPackage",
       "activation": "managed",
       "supportedProducts": [
