@@ -633,8 +633,10 @@ source is implemented.
 
 ### Scenery
 
-The separate `Scenery` tab works on one airport package, without an aircraft
-selection or online catalog. It can remove selected native service-vehicle
+The `Scenery` tab works independently of aircraft selection and the online
+catalog. Choose `Airport package` or `Library LOD · simHeaven X-WORLD Pro`.
+
+**Airport package** works on one airport at a time. It can remove selected native service-vehicle
 records, reduce supported decorative parked-car placements and add a missing
 LOD to a supported static object. Nothing is selected automatically.
 
@@ -644,11 +646,22 @@ MTK backs up and verifies the files. `Restore` returns the saved baseline;
 `Undo restore` reapplies the saved optimization. Restore before using a vendor
 updater, then analyze and review again after that update.
 
-This feature is experimental. Writes support local Windows/NTFS, macOS/APFS
+Airport optimization is experimental. Writes support local Windows/NTFS, macOS/APFS
 and Linux x64/ext4 storage. Toolkit state and backups also need supported local
 storage. Unsupported files or consumers
 can make individual actions unavailable. Simulator visual and FPS checks are
-still pending. See the [Scenery guide](SCENERY_OPTIMIZATION.md) for supported
+still pending.
+
+**Library LOD** adjusts how far away houses and apartment buildings are visible
+in simHeaven X-WORLD Pro 1.4. Choose the X-Plane installation and click
+`Analyze`. To apply changes, select a separate, unmodified copy of the 1.4
+library outside X-Plane. Select the groups, set the distances and review
+the affected models. Changes apply to all regions using those models.
+Close X-Plane and scenery updaters before applying changes. Restart X-Plane
+after applying or restoring, and use `Restore` before updating simHeaven.
+Library changes require local Windows/NTFS or macOS/APFS storage.
+
+See the [Scenery guide](SCENERY_OPTIMIZATION.md) for supported
 actions, backup storage and interrupted-operation recovery.
 
 ### Settings

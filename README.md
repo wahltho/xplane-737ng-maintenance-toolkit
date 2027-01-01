@@ -7,10 +7,11 @@ The Toolkit manages aircraft updates, optional patches and components for
 supported Zibo and LevelUp installations. Development and builds are maintained
 in a separate private repository.
 
-The experimental [Scenery tab](docs/SCENERY_OPTIMIZATION.md) offers optional
-airport optimizations with verified backups, Restore and Undo restore. Changes
-are enabled on local Windows/NTFS, macOS/APFS and Linux x64/ext4 storage.
-Simulator visual and FPS checks remain open.
+The experimental [Scenery tab](docs/SCENERY_OPTIMIZATION.md) offers airport
+optimizations on local Windows/NTFS, macOS/APFS and Linux x64/ext4 storage.
+On Windows/NTFS and macOS/APFS it also supports visibility distances for
+houses and apartment buildings in simHeaven X-WORLD Pro 1.4. Both modes
+provide verified backups, Restore and Undo restore.
 
 - [Download the latest release](https://github.com/wahltho/xplane-737ng-maintenance-toolkit/releases/latest)
 - [Installation and user manual](docs/USER_MANUAL.md)

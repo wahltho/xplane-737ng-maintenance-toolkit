@@ -1,6 +1,8 @@
 # Scenery optimization
 
-The Scenery tab works on one airport package at a time. It does not need an
+The Scenery tab offers **Airport package** and **Library LOD · simHeaven
+X-WORLD Pro**. Both work independently of aircraft selection and the online
+catalog. The airport workflow covers one airport package at a time. It does not need an
 aircraft selection or the online package catalog. Nothing is selected by default.
 
 This first version offers three changes:
@@ -19,7 +21,60 @@ These changes affect what you see. They do not promise a particular FPS gain.
 Textures, lighting, terrain, vegetation, scenery ordering and xOrganizer data
 are outside this feature.
 
-## Using it
+## Library LOD for simHeaven X-WORLD Pro 1.4
+
+Select the X-Plane installation, switch to **Library LOD** and choose
+**Analyze**. MTK reads the main library and checks the active providers for
+overlapping exports. The two selectable groups are houses and apartment
+buildings. Expand a group to view its models, virtual names and exclusion
+reasons. The main library is the only write target. Regional packages and
+X-Plane resources reached through XP12_libs are read-only.
+
+Active packages in scenery_packs.ini may use a direct Custom Scenery entry
+or an absolute local path, including a different drive on Windows. MTK reads
+their library.txt when present and checks the package identity and exports
+again before applying changes or undoing a restore. Disabled packages with
+valid native paths are skipped. A missing or unreadable active package, a
+link, or an ambiguous path prevents optimization. External packages must be
+separate from X-Plane and Toolkit storage. Windows drive paths must refer to
+a local drive. The NTFS and APFS write requirements apply to writable storage.
+
+To enable changes, select a separate, unmodified copy of the X-WORLD Pro 1.4
+Library outside X-Plane. MTK compares the version, export list, eligible
+objects and their textures against this copy. The user supplies the reference
+and is responsible for its provenance. A previously modified installation may
+have no eligible changes. Analysis without a reference is read-only.
+
+Select one or both groups. The initial limits are 4,000 m for houses and
+6,500 m for apartment buildings. You may increase each up to 10,000 m.
+A shorter authored distance is kept. A model without an explicit distance
+uses X-Plane's automatic LOD until you apply the selection. Only supported
+static OBJ8 geometry with no LOD or a single initial LOD is eligible.
+An unsupported variant can protect the entire group of related virtual names.
+
+**Review selection** lists the exact targets and storage requirements.
+**Apply reviewed selection** rechecks the approved changes, creates backups
+and verifies the installed bytes. Close X-Plane and scenery updaters before
+writing. Restart X-Plane after applying or restoring the selection. The pilot
+supports local APFS on macOS and local NTFS on Windows.
+
+Use **Restore** before updating simHeaven. **Undo restore** requires the
+same reference, exports and dependencies. Restore checks the saved images
+and the managed files independently of the current reference. If a target
+has changed, MTK preserves it and reports the conflict. The main installation
+and reference folders must remain separate. Preserve the Toolkit state and
+backup directories together with the ownership record in Custom Scenery.
+Existing selections continue to use the backup folder recorded when you
+applied them. Changing the setting affects new selections.
+MTK records the operation before creating the staging folder in Custom Scenery.
+After an interruption during preparation, restart MTK with X-Plane closed.
+Recovery removes the recorded staging files and keeps the previous selection
+active. If a staged file has unexpected contents, MTK preserves it and reports
+the conflict. An interruption before MTK can identify a reservation may leave
+a hidden .mtk-slot-*.tmp file in Custom Scenery. Recovery preserves that file
+and subsequent analysis can proceed. All groups start unselected.
+
+## Using the airport mode
 
 1. Close X-Plane. Select its installation and one airport package directly inside
    Custom Scenery. A package entry linked to a local external folder is supported;
